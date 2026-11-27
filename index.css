@@ -17,10 +17,11 @@ body {
 
 .card {
     background-color: white;
-    padding: 15px;
+    padding: 25px;
     width: 350px;
     text-align: center;
     border: 1px solid #dddddd;
+    border-radius: 10px;
 }
 
 h1 {
